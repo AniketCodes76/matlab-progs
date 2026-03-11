@@ -1,0 +1,5 @@
+clc
+clear all
+close all
+a=input("Enter an integer:")
+if rem(a,2)
